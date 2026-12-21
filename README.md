@@ -4,7 +4,7 @@
 
 0.9.0 起，`dsh-mizar` 不再自己对外服务：没有监听器、没有配对码、没有设备名册、没有中继、
 没有推送、没有面板。手机不再直连 DSH。它只做一件事——把 DSH 进程里的东西交给
-[AGI Mizar](https://github.com/ShirazuNagisa/AGI-Mizar) 桌面端。
+[AGI Mizar](https://github.com/DSH-Mizar-Dev/AGI-Mizar) 桌面端。
 
 ```
 手机 App ──▶ AGI Mizar 桌面端 ──▶ 本插件（在 DSH 进程内）──▶ DSH
@@ -17,12 +17,12 @@
 
 | 仓库 | 角色 |
 |---|---|
-| [AGI Mizar](https://github.com/ShirazuNagisa/AGI-Mizar) | 桌面端，唯一的宿主与网关 |
+| [AGI Mizar](https://github.com/DSH-Mizar-Dev/AGI-Mizar) | 桌面端，唯一的宿主与网关 |
 | **DSH-Mizar（本仓库）** | DSH 侧辅助插件 |
 | DSH-Mizar-iOS | iPhone / iPad App |
 | DSH-Mizar-Android | Android App |
 | DSH-Mizar-Relay | 中继与账户服务 |
-| [Mizarllm](https://github.com/ShirazuNagisa/Mizarllm) | 本轮完成度判官模型（可选） |
+| [Mizarllm](https://github.com/DSH-Mizar-Dev/Mizarllm) | 本轮完成度判官模型（可选） |
 
 ---
 
